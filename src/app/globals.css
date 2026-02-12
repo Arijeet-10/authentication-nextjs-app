@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* You can add custom theme variables or base styles below */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* Optional: Smooth transitions for the whole app */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
